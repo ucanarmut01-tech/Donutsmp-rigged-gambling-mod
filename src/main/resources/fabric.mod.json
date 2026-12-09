@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "payoutmod",
+  "version": "${version}",
+  "name": "Payout Mod",
+  "description": "Client-side /payout and /start commands",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.payout.PayoutMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
